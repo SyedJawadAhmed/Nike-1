@@ -1,0 +1,30 @@
+@mixin Fsixteen() {
+    font-size: 16px;
+}
+
+@mixin flex($dir: row, $justify: center, $align: center) {
+    display: flex;
+    justify-content: $justify;
+    align-items: $align;
+    flex-direction: $dir;
+}
+
+@mixin grid($col:repeat(2,1fr)) {
+    display: grid;
+    grid-template-columns: $col;
+}
+
+@mixin background($url: "/nike-just-do-it.avif", $size: cover, $position: center) {
+    background-image: url($url);
+    background-size: $size;
+    background-position: $position;
+    background-repeat: no-repeat;
+}
+
+@mixin smallbtn() {
+    padding: 6px 16px;
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 100px;
+}
