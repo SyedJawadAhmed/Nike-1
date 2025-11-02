@@ -13,6 +13,27 @@
     height: 100%;
 }
 
+// jawad made
+
+.caption{
+    text-align:left;
+    // border: 3px solid pink;
+    color: white;
+    margin-left: 1rem;
+    margin-bottom: 2rem;
+}
+.caption h4{
+    color: rgb(245, 242, 242);
+    margin-left: 1rem;
+    margin-bottom: 0rem;
+    white-space: normal; 
+}
+.caption h3{
+    color: rgb(244, 247, 248);
+    margin-left: 1rem;
+    margin-bottom: 0rem;
+    
+}
 .fullwidth_parent {
     @include flex();
     height: 100%;
@@ -28,6 +49,11 @@
     // align-self: flex-end;
 }
 
+// jawad made  
+
 .btn button {
     @include smallbtn();
+    margin-top: 0.5rem;
+    margin-left: 0.8rem;
+    // border: 5px solid green;
 }

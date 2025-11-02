@@ -8,7 +8,7 @@ export default function Home() {
   return (
   <div>
     <Nav />
-    <Banner />
+    {/* <Banner /> */}
     <HomeSection2 />
       <HomeSection3 />
   </div>
